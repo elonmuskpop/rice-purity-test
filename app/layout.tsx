@@ -25,6 +25,9 @@ export const metadata: Metadata = {
     icon: "/favicon.ico",
     apple: "/icon-192.png",
   },
+  verification: {
+    google: "AeCAK_WixSIUQAGjPQmZSw2omZNePJD_oWto2nDWYd0",
+  },
 };
 
 export const viewport: Viewport = {
