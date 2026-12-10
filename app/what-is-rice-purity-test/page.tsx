@@ -76,6 +76,38 @@ export default function WhatIsRicePurityTestPage() {
           standardized checklist you have done.
         </p>
 
+        <h2>Key Facts at a Glance</h2>
+        <div className="overflow-x-auto rounded-xl border border-slate-200">
+          <table className="w-full border-collapse text-left text-sm">
+            <tbody className="divide-y divide-slate-200">
+              <tr>
+                <th className="bg-slate-50 px-4 py-3 font-semibold text-slate-900">Origin</th>
+                <td className="px-4 py-3">Rice University (Houston, Texas)</td>
+              </tr>
+              <tr>
+                <th className="bg-slate-50 px-4 py-3 font-semibold text-slate-900">First Published</th>
+                <td className="px-4 py-3">1924 in <em>The Rice Thresher</em> student newspaper</td>
+              </tr>
+              <tr>
+                <th className="bg-slate-50 px-4 py-3 font-semibold text-slate-900">Format</th>
+                <td className="px-4 py-3">100 yes-or-no checklist items</td>
+              </tr>
+              <tr>
+                <th className="bg-slate-50 px-4 py-3 font-semibold text-slate-900">Score Scale</th>
+                <td className="px-4 py-3">0 to 100 (100 = 0 items checked)</td>
+              </tr>
+              <tr>
+                <th className="bg-slate-50 px-4 py-3 font-semibold text-slate-900">Completion Time</th>
+                <td className="px-4 py-3">Approximately 2–3 minutes</td>
+              </tr>
+              <tr>
+                <th className="bg-slate-50 px-4 py-3 font-semibold text-slate-900">Purpose</th>
+                <td className="px-4 py-3">Social icebreaker and personal milestone benchmark</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
         <h2>How the Format Works</h2>
         <p>
           You start with a baseline score of <strong>100</strong>. As you read

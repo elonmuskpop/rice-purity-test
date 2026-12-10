@@ -11,6 +11,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
+import { InteractiveTestSection } from "@/components/InteractiveTestSection";
 import { createPageMetadata } from "@/lib/seo";
 import { buildWebPageSchema } from "@/lib/schema";
 import { SITE_CONFIG } from "@/lib/site-config";
@@ -200,6 +201,77 @@ export default function HomePage() {
               </Link>
             );
           })}
+        </div>
+      </section>
+
+      {/* Interactive Quick Test Preview */}
+      <section
+        aria-labelledby="quick-test-heading"
+        className="mx-auto max-w-6xl px-4 pb-12 sm:px-6 lg:px-8"
+      >
+        <h2
+          id="quick-test-heading"
+          className="mb-4 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl"
+        >
+          Quick Rice Purity Self-Check
+        </h2>
+        <InteractiveTestSection />
+      </section>
+
+      {/* Score Tiers at a Glance Table (Featured Snippet Friendly) */}
+      <section
+        aria-labelledby="score-table-heading"
+        className="mx-auto max-w-6xl px-4 pb-12 sm:px-6 lg:px-8"
+      >
+        <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs sm:p-8">
+          <h2
+            id="score-table-heading"
+            className="text-2xl font-bold tracking-tight text-slate-900"
+          >
+            Rice Purity Score Ranges at a Glance
+          </h2>
+          <p className="mt-2 text-sm text-slate-600">
+            Every Rice Purity Test score falls between 0 and 100 using the
+            formula <code className="font-semibold text-slate-800">100 &minus; checked items</code>.
+          </p>
+          <div className="mt-5 overflow-x-auto">
+            <table className="w-full border-collapse text-left text-sm">
+              <thead>
+                <tr className="border-b border-slate-200 bg-slate-50 text-xs font-semibold uppercase tracking-wider text-slate-600">
+                  <th className="px-4 py-3">Score Range</th>
+                  <th className="px-4 py-3">General Tier</th>
+                  <th className="px-4 py-3">What It Typically Reflects</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200 text-slate-700">
+                <tr>
+                  <td className="px-4 py-3 font-bold text-slate-900">95 – 100</td>
+                  <td className="px-4 py-3">Very High Purity</td>
+                  <td className="px-4 py-3">0–5 items checked; common among younger students or cautious routines.</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-bold text-slate-900">80 – 94</td>
+                  <td className="px-4 py-3">High / Mild Experience</td>
+                  <td className="px-4 py-3">Early dating milestones and minor everyday rule-bending.</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-bold text-slate-900">55 – 79</td>
+                  <td className="px-4 py-3">Average Young Adult</td>
+                  <td className="px-4 py-3">Typical college range mixing social life, dating, and experimentation.</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-bold text-slate-900">30 – 54</td>
+                  <td className="px-4 py-3">Adventurous</td>
+                  <td className="px-4 py-3">More than half of the 100 items checked; active nightlife or bold choices.</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-bold text-slate-900">0 – 29</td>
+                  <td className="px-4 py-3">Rare / Extreme</td>
+                  <td className="px-4 py-3">Includes most high-risk, legal, and uncommon prompts near the end.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
 

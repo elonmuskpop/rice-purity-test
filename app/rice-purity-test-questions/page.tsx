@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArticleLayout } from "@/components/ArticleLayout";
+import { InteractiveTestSection } from "@/components/InteractiveTestSection";
 import { JsonLd } from "@/components/JsonLd";
 import { createPageMetadata } from "@/lib/seo";
 import {
@@ -114,6 +115,13 @@ export default function QuestionsOverviewPage() {
             </div>
           ))}
         </div>
+
+        <h2>Try a 20-Item Interactive Sample</h2>
+        <p>
+          Want to see how questions from each tier affect your score before
+          taking the full 100-item checklist? Try this quick preview:
+        </p>
+        <InteractiveTestSection />
 
         <h2>Why Some Questions Feel Outdated</h2>
         <p>

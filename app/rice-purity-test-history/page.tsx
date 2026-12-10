@@ -111,6 +111,36 @@ export default function RicePurityHistoryPage() {
           at the same time or compare freshman-year vs. senior-year
           results—keep the tradition alive.
         </p>
+
+        <h2>Century-Long Timeline (1924 – Present)</h2>
+        <div className="overflow-x-auto rounded-xl border border-slate-200">
+          <table className="w-full border-collapse text-left text-sm">
+            <thead>
+              <tr className="border-b border-slate-200 bg-slate-50 text-xs font-semibold uppercase tracking-wider text-slate-600">
+                <th className="px-4 py-3">Era</th>
+                <th className="px-4 py-3">Milestone</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-200">
+              <tr>
+                <td className="px-4 py-3 font-bold text-slate-900">1924</td>
+                <td className="px-4 py-3">Earliest campus purity questionnaire published in <em>The Rice Thresher</em>.</td>
+              </tr>
+              <tr>
+                <td className="px-4 py-3 font-bold text-slate-900">1960s–1980s</td>
+                <td className="px-4 py-3">Printed O-Week handouts revised by residential college students.</td>
+              </tr>
+              <tr>
+                <td className="px-4 py-3 font-bold text-slate-900">1990s–2000s</td>
+                <td className="px-4 py-3">Standardized 100-question HTML versions spread across early university websites.</td>
+              </tr>
+              <tr>
+                <td className="px-4 py-3 font-bold text-slate-900">2010s–Today</td>
+                <td className="px-4 py-3">Became a global social media benchmark across TikTok, YouTube, and college forums.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
         <p>
           If you want to experience the standardized 100-item format that grew
           out of this history, you can visit an{" "}

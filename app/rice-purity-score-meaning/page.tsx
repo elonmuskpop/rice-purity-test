@@ -139,6 +139,45 @@ export default function ScoreMeaningPage() {
           score 62 by the time they graduate from college.
         </p>
 
+        <h2>Typical Score Ranges by Life Stage</h2>
+        <p>
+          While there is no official global database, informal student surveys
+          commonly show scores clustering around these broad ranges:
+        </p>
+        <div className="overflow-x-auto rounded-xl border border-slate-200">
+          <table className="w-full border-collapse text-left text-sm">
+            <thead>
+              <tr className="border-b border-slate-200 bg-slate-50 text-xs font-semibold uppercase tracking-wider text-slate-600">
+                <th className="px-4 py-3">Life Stage</th>
+                <th className="px-4 py-3">Common Range</th>
+                <th className="px-4 py-3">Context</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-200">
+              <tr>
+                <td className="px-4 py-3 font-bold text-slate-900">High School</td>
+                <td className="px-4 py-3 font-semibold text-blue-700">75 – 95</td>
+                <td className="px-4 py-3">Fewer independent social, travel, and adult experiences.</td>
+              </tr>
+              <tr>
+                <td className="px-4 py-3 font-bold text-slate-900">College Freshman</td>
+                <td className="px-4 py-3 font-semibold text-blue-700">68 – 88</td>
+                <td className="px-4 py-3">Transition into campus life and early independence.</td>
+              </tr>
+              <tr>
+                <td className="px-4 py-3 font-bold text-slate-900">College Senior</td>
+                <td className="px-4 py-3 font-semibold text-blue-700">45 – 72</td>
+                <td className="px-4 py-3">Broader dating, social, and campus milestone history.</td>
+              </tr>
+              <tr>
+                <td className="px-4 py-3 font-bold text-slate-900">Mid-20s &amp; Older</td>
+                <td className="px-4 py-3 font-semibold text-blue-700">35 – 68</td>
+                <td className="px-4 py-3">Reflects accumulated years of adult life experiences.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
         <h2>Keep Perspective: No Score Is &ldquo;Better&rdquo;</h2>
         <p>
           Despite the word &ldquo;purity&rdquo; in the title, a higher score is
